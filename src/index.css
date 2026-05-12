@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  /* Third Horizon brand */
+  --color-th-dark-blue:    #224057;
+  --color-th-medium-blue:  #234D8B;
+  --color-th-gold:         #F8C762;
+  --color-th-gray:         #6F7072;
+  --color-th-light-blue-bg:#E8F0F8;
+  --color-th-light-gold-bg:#FDF5E6;
+
+  /* Generic status palette (kept compatible with mma-* colors used in seeded shells) */
+  --color-app-success: #00AC41;
+  --color-app-warning: #FFBE00;
+  --color-app-danger:  #EF4E45;
+  --color-app-info:    #009DE0;
+
+  --color-app-bg:     #F7F9FC;
+  --color-app-text:   #565656;
+  --color-app-muted:  #8096B2;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #F7F9FC;
+  color: #565656;
+  font-family: 'Inter', 'Segoe UI', Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* small scrollbar polish for drawer */
+.scrollbar-thin::-webkit-scrollbar { width: 6px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 3px; }
