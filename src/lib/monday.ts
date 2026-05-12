@@ -41,7 +41,8 @@ export async function loadBoard(): Promise<MondayLoadResult> {
       warnings: ['VITE_MONDAY_API_TOKEN not set — falling back to demo data'],
     };
   }
-  if (!CLIENT_CONFIG.mondayBoardId || CLIENT_CONFIG.mondayBoardId === '0') {
+  const boardId = CLIENT_CONFIG.mondayBoardId as string;
+  if (!boardId || boardId === '0') {
     return {
       phases: DEMO_PHASES,
       projects: DEMO_PROJECTS,
